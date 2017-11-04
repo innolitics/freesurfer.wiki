@@ -1,6 +1,6 @@
 # Assesment Phase
 1. Validate current unmodified branch.
-2. Light refactor of matlab code.
+2. Light refactor of [MatLab](https://github.com/innolitics/freesurfer/wiki/MatLab) code.
 3. List likely sections in code below.
 4. Estimate time needed for each section.
 5. List non coding tasks.
