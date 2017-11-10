@@ -1,3 +1,6 @@
 = ITK Library =
  * [[The ITK Software Guide|https://itk.org/ItkSoftwareGuide.pdf]]
  * [[ItkPythonPackage Documentation|https://github.com/InsightSoftwareConsortium/ITKPythonPackage]]
+
+== Testing ==
+ * [[Pytest compatibility issue|https://issues.itk.org/jira/browse/ITK-3455]] use --assert=plain for pytest
